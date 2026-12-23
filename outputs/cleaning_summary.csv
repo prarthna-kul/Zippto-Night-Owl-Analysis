@@ -1,0 +1,7 @@
+Metric,Value
+Original rows,340249
+Rows after exact deduplication,339116
+Exact duplicates removed,1133
+Non-test records,338205
+Delivered records,319394
+Refund candidate records,10086
