@@ -1,0 +1,7 @@
+Dataset,Rows,Columns,Missing Values,Duplicate Rows
+orders,340249,15,299820,1133
+customers,42000,3,0,0
+stores,28,3,0,0
+riders,240,2,0,0
+experiment,42000,3,0,0
+cost_by_hour,24,2,0,0
