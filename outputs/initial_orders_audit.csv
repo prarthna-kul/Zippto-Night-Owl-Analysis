@@ -1,0 +1,10 @@
+Metric,Value
+Total Rows,340249
+Total Columns,15
+Total Missing Cells,299820
+Rows With Missing Values,282509
+Rows Without Missing Values,57740
+Exact Duplicate Rows,1133
+Unique Order IDs,336547
+Rows Involved in Repeated Order IDs,7404
+Extra Duplicate Order ID Rows,3702
